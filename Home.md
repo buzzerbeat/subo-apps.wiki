@@ -2,8 +2,9 @@
 
 ## 结构
 
-* [简易部署](INSTALL.md)
-* [目录结构](STRUCTURE.md)
+* [简易部署](https://github.com/buzzerbeat/subo-apps/wiki/INSTALL)
+* [目录结构](https://github.com/buzzerbeat/subo-apps/wiki/Structures)
+* [简易部署](https://github.com/buzzerbeat/subo-apps/wiki/AddApps)
 
 
 ## 子项目  
