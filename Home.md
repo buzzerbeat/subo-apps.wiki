@@ -10,8 +10,10 @@
 
 ## 子项目  
 
-* 公有库
+* [common](https://github.com/buzzerbeat/subo-apps/wiki/common)
+* [media](https://github.com/buzzerbeat/subo-apps/wiki/media)
+* [console](https://github.com/buzzerbeat/subo-apps/wiki/console)
 * 后台管理
-* 轻松一刻
 * 壁纸
+* 轻松一刻
 
