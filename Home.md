@@ -4,7 +4,8 @@
 
 * [简易部署](https://github.com/buzzerbeat/subo-apps/wiki/INSTALL)
 * [目录结构](https://github.com/buzzerbeat/subo-apps/wiki/Structures)
-* [简易部署](https://github.com/buzzerbeat/subo-apps/wiki/AddApps)
+* [环境部署](https://github.com/buzzerbeat/subo-apps/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+* [创建子应用](https://github.com/buzzerbeat/subo-apps/wiki/%E5%88%9B%E5%BB%BA%E5%AD%90%E5%BA%94%E7%94%A8)
 
 
 ## 子项目  
