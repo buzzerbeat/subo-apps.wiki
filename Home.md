@@ -14,6 +14,6 @@
 * [media](https://github.com/buzzerbeat/subo-apps/wiki/media)
 * [console](https://github.com/buzzerbeat/subo-apps/wiki/console)
 * 后台管理
-* 壁纸
+* [壁纸API](https://github.com/buzzerbeat/subo-apps/wiki/壁纸API)
 * 轻松一刻
 
