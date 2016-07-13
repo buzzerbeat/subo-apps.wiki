@@ -10,6 +10,9 @@ API
        
        /images
 
+参数：
+       album=[id]
+
 ### 分类列表\[GET\]\[REST\]
        
        /albums
