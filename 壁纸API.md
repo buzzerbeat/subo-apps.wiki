@@ -11,7 +11,7 @@ API
        /images
 
 参数：
-       album=[id]
+       cat=[id]
 
 ### 分类列表\[GET\]\[REST\]
        
