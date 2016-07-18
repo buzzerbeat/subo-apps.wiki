@@ -82,7 +82,7 @@
 
 将密文传参到我们服务器接口完成转换。
 
-转换接口 `/video/decode` 参数 `url` ，返回即为实际的视频url
+转换接口 `/video/decode/<code>` 参数 `code` ，返回即为实际的视频url
 
 
 API
