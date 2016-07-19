@@ -1,3 +1,10 @@
+## app标示的说明
+
+特别注意：所有app的接口都要在Cookie末尾追加from_app=[wallpaper|microvideo|...]等标示当前应用的对应keyword；这样才能区分不同应用；
+
+## API
+
+
 ### 用户信息\[GET\]\[Auth\]
 
        /user/info  
@@ -14,39 +21,38 @@
       "user": {
         "accessToken": "",
         "refreshToken": "",
-        "username": "aaaaa",
-  "avatarImg": {
-    "width": 400,
-    "height": 500,
-    "mime": "image/jpeg",
-    "md5": "9ee20304d23ca7b148983001ed5719c6",
-    "size": 22984,
-    "dynamic": 0,
-    "sid": "O4EcMkVvHYw",
-    "dotExt": ".jpg"
-  },
-  "personal_sign": "什么都没有",
-  "mobile": "18513557207",
-  "bindQq": false,
-  "bindWeibo": false,
-  "bindWeixin": false,
-  "nameEditable": {
-    "editable": false,
-    "editable_time": 7776000
-  }
+        "username": "test",
+        "avatarImg": {
+          "width": 400,
+          "height": 500,
+          "mime": "image/jpeg",
+          "md5": "9ee20304d23ca7b148983001ed5719c6",
+          "size": 22984,
+          "dynamic": 0,
+          "sid": "O4EcMkVvHYw",
+          "dotExt": ".jpg"
+        },
+        "personal_sign": "",
+        "mobile": "18513557207",
+        "bindQq": false,
+        "bindWeibo": false,
+        "bindWeixin": false,
+        "nameEditable": {
+          "editable": false,
+          "editable_time": 7776000
+        }
       }
     }
 
 ### 手机号注册\[POST\]
 
-       /v2/user/register   
+       /user/register   
 参数
-- token\* : 临时用户的token
 - mobile : 手机号
 - password : 密码
 - client : client id
 - client_secret : client secret
-- nickname : 昵称，中英文数字下划线，长度2-12
+- username : 昵称，中英文数字下划线，长度2-12
 - avatarFile\* : 上传头像文件
 
 返回
@@ -56,15 +62,14 @@
 
 ### 第三方注册\[POST\]
 
-       /v2/user/third-register   
+       /user/third-register   
 参数
-- token\* : 临时用户的token
 - from : 值为qq，weixin，weibo
 - oid : 第三方唯一标示
 - third_token : 第三方access_token
 - client : client id
 - client_secret : client secret
-- nickname : 昵称，第三方请求的昵称
+- username : 昵称，第三方请求的昵称
 - avatarFile\* : 上传头像文件
 - avatar\* : 上传头像url
 
@@ -76,9 +81,8 @@
 
 ### 手机号登录\[POST\]
 
-       /v2/user/login   
+       /user/login   
 参数
-- token\* : 临时用户的token
 - mobile : 手机号
 - password : 密码
 - client : client id
@@ -92,9 +96,8 @@
 
 ### 第三方登录\[POST\]
 
-       /v2/user/third-login   
+       /user/third-login   
 参数
-- token\* : 临时用户的token
 - from : 值为qq，weixin，weibo
 - oid : 第三方唯一标示
 - third_token : 第三方access_token
@@ -109,7 +112,7 @@
 
 ### 请求短信验证码\[POST\]
 
-       /v2/user/request-code   
+       /user/request-code   
 参数
 - mobile : 手机号
 
@@ -119,7 +122,7 @@
 
 ### 验证短信验证码\[POST\]
 
-       /v2/user/verify-code   
+       /user/verify-code   
 参数
 - mobile : 手机号
 - code : 验证码
@@ -132,7 +135,7 @@
 
        /v2/user/edit
 参数
-- nick_name\* : 昵称，中英文数字下划线，长度2-12，不允许重复，3个月只能改一次
+- username\* : 昵称，中英文数字下划线，长度2-12，不允许重复，3个月只能改一次
 - sex\* : 性别
 - avatarFile\* : 头像文件
 - password\* : 密码
@@ -157,7 +160,7 @@
 
 ### 手机号验证\[POST\]
 
-       /v2/user/mobile-valid
+       /user/mobile-valid
 参数
 - mobile : 手机号
 
@@ -167,7 +170,7 @@
 
 ### 手机号绑定\[POST\]\[Auth\]
 
-       /v2/user/bind
+       /user/bind
 参数
 - mobile : 手机号
 - password : 密码
@@ -178,7 +181,7 @@
 
 ### 第三方验证\[POST\]
 
-       /v2/user/third-valid
+       /user/third-valid
 参数
 - oid : 第三方oid
 - from : 值为qq，weixin，weibo
@@ -190,7 +193,7 @@
 
 ### Token过期更新\[POST\]
 
-       /v2/user/refresh
+       /user/refresh
 参数
 - refresh_token : 刷新token
 - client : client id
@@ -217,7 +220,7 @@
 
 ### Token检查\[GET\]
 
-       /v2/user/token-check
+       /user/token-check
 
 参数
 - client : client id，默认old_version
