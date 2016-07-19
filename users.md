@@ -1,6 +1,6 @@
 ## app标示的说明
 
-特别注意：所有app的接口都要在Cookie末尾追加from_app=[wallpaper|microvideo|...]等标示当前应用的对应keyword；这样才能区分不同应用；
+特别注意：所有app的接口都要在Cookie末尾追加 `from_app=[wallpaper|microvideo|...]` 等标示当前应用的对应keyword；这样才能区分不同应用；
 
 ## API
 
