@@ -1,0 +1,226 @@
+### 用户注册\[POST\]
+      /user/register       
+参数
+- uuid : 设备uuid
+
+返回
+
+        {
+          "status": 0,
+          "message": "",
+          "user": {
+            "auth_key": "token"
+          }
+        }
+
+### 用户信息\[GET\]\[Auth\]
+
+       /user/info  
+       
+参数
+- client : client id
+
+
+返回
+
+    {
+      "status": 0,
+      "message": "",
+      "user": {
+        "accessToken": "", //token，仅当client有值时有效
+        "refreshToken": "",//refreshToken，仅当client有值时有效
+        "auth_key": "S8Mc8HRW9JPGWgEEcadPOh1F-hdlMVVX", //auth_key，旧版本token
+        "points": 10,
+        "nick_name": null,
+        "avatarSid": "aAwsokgc840" //头像sid
+      }
+    }
+
+### 手机号注册\[POST\]
+
+       /v2/user/register   
+参数
+- token\* : 临时用户的token
+- mobile : 手机号
+- password : 密码
+- client : client id
+- client_secret : client secret
+- nickname : 昵称，中英文数字下划线，长度2-12
+- avatarFile\* : 上传头像文件
+
+返回
+- status : 0成功1失败
+- message : 消息
+- user\* : 成功时返回userInfo，参考/user/info
+
+### 第三方注册\[POST\]
+
+       /v2/user/third-register   
+参数
+- token\* : 临时用户的token
+- from : 值为qq，weixin，weibo
+- oid : 第三方唯一标示
+- third_token : 第三方access_token
+- client : client id
+- client_secret : client secret
+- nickname : 昵称，第三方请求的昵称
+- avatarFile\* : 上传头像文件
+- avatar\* : 上传头像url
+
+返回
+- status : 0成功1失败
+- message : 消息
+- user\* : 成功时返回userInfo，参考/user/info
+
+
+### 手机号登录\[POST\]
+
+       /v2/user/login   
+参数
+- token\* : 临时用户的token
+- mobile : 手机号
+- password : 密码
+- client : client id
+- client_secret : client secret
+
+返回
+- status : 0成功1失败
+- message : 消息
+- user\* : 成功时返回userInfo，参考/user/info
+
+
+### 第三方登录\[POST\]
+
+       /v2/user/third-login   
+参数
+- token\* : 临时用户的token
+- from : 值为qq，weixin，weibo
+- oid : 第三方唯一标示
+- third_token : 第三方access_token
+- client : client id
+- client_secret : client secret
+
+返回
+- status : 0成功1失败
+- message : 消息
+- user\* : 成功时返回userInfo，参考/user/info
+
+
+### 请求短信验证码\[POST\]
+
+       /v2/user/request-code   
+参数
+- mobile : 手机号
+
+返回
+- status : 0成功1失败
+- message : 消息
+
+### 验证短信验证码\[POST\]
+
+       /v2/user/verify-code   
+参数
+- mobile : 手机号
+- code : 验证码
+
+返回
+- status : 0成功1失败
+- message : 消息
+
+### 修改资料：密码，昵称，性别，头像\[POST\]\[Auth\]
+
+       /v2/user/edit
+参数
+- nick_name\* : 昵称，中英文数字下划线，长度2-12，不允许重复，3个月只能改一次
+- sex\* : 性别
+- avatarFile\* : 头像文件
+- password\* : 密码
+- personal_sign\* : 个人签名
+
+返回
+- status : 0成功1失败
+- message : 消息
+
+说明：
+    需要改哪项传对应字段，不需要修改的字段千万不要传！
+    
+### 昵称验证\[POST\]
+
+       /v2/user/name-valid
+参数
+- nickname : 昵称
+
+返回
+- status : 0成功1失败
+- message : 消息
+
+### 手机号验证\[POST\]
+
+       /v2/user/mobile-valid
+参数
+- mobile : 手机号
+
+返回
+- status : 0成功1失败
+- message : 消息
+
+### 手机号绑定\[POST\]\[Auth\]
+
+       /v2/user/bind
+参数
+- mobile : 手机号
+- password : 密码
+
+返回
+- status : 0成功1失败
+- message : 消息
+
+### 第三方验证\[POST\]
+
+       /v2/user/third-valid
+参数
+- oid : 第三方oid
+- from : 值为qq，weixin，weibo
+
+返回
+- status : 0成功1失败
+- message : 消息
+
+
+### Token过期更新\[POST\]
+
+       /v2/user/refresh
+参数
+- refresh_token : 刷新token
+- client : client id
+- client_secret : client secret
+
+返回
+- status : 0成功1失败
+- message : 消息
+- user\* : 成功时返回userInfo，参考/user/info
+
+### 发评论\[POST\]\[Auth\]
+
+       /post/send
+参数
+- content : 评论内容
+- sid : 资源sid
+- reply\* : 回复评论的sid
+
+返回
+- status : 0成功1失败
+- message : 消息
+- data : 成功的话，返回评论实体
+
+
+### Token检查\[GET\]
+
+       /v2/user/token-check
+
+参数
+- client : client id，默认old_version
+- token : access_token
+返回
+- status : 0成功,未过期1失败，已过期
+- message : 消息
