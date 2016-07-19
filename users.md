@@ -1,18 +1,3 @@
-### 用户注册\[POST\]
-      /user/register       
-参数
-- uuid : 设备uuid
-
-返回
-
-        {
-          "status": 0,
-          "message": "",
-          "user": {
-            "auth_key": "token"
-          }
-        }
-
 ### 用户信息\[GET\]\[Auth\]
 
        /user/info  
@@ -27,12 +12,28 @@
       "status": 0,
       "message": "",
       "user": {
-        "accessToken": "", //token，仅当client有值时有效
-        "refreshToken": "",//refreshToken，仅当client有值时有效
-        "auth_key": "S8Mc8HRW9JPGWgEEcadPOh1F-hdlMVVX", //auth_key，旧版本token
-        "points": 10,
-        "nick_name": null,
-        "avatarSid": "aAwsokgc840" //头像sid
+        "accessToken": "",
+        "refreshToken": "",
+        "username": "aaaaa",
+  "avatarImg": {
+    "width": 400,
+    "height": 500,
+    "mime": "image/jpeg",
+    "md5": "9ee20304d23ca7b148983001ed5719c6",
+    "size": 22984,
+    "dynamic": 0,
+    "sid": "O4EcMkVvHYw",
+    "dotExt": ".jpg"
+  },
+  "personal_sign": "什么都没有",
+  "mobile": "18513557207",
+  "bindQq": false,
+  "bindWeibo": false,
+  "bindWeixin": false,
+  "nameEditable": {
+    "editable": false,
+    "editable_time": 7776000
+  }
       }
     }
 
