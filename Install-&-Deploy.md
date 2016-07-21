@@ -1,5 +1,15 @@
 # 部署/安装
 
+## Git快速部署
+
+    git clone git@github.com:buzzerbeat/subo-apps.git #git拉取subo-apps版本库
+
+    git submodule update --init --recursive #对子模块的部署
+
+   
+
+
+
 ## 系统要求
 
 PHP版本需要5.4以上
