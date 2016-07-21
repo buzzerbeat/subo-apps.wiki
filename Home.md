@@ -2,10 +2,10 @@
 
 ## 结构
 
-* [简易部署](https://github.com/buzzerbeat/subo-apps/wiki/INSTALL)
-* [目录结构](https://github.com/buzzerbeat/subo-apps/wiki/Structures)
-* [环境部署](https://github.com/buzzerbeat/subo-apps/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
-* [创建子应用](https://github.com/buzzerbeat/subo-apps/wiki/%E5%88%9B%E5%BB%BA%E5%AD%90%E5%BA%94%E7%94%A8)
+* [简易部署](https://github.com/buzzerbeat/subo-apps/wiki/Install-&-Deploy)
+* [目录结构](https://github.com/buzzerbeat/subo-apps/wiki/Project-structures)
+* [环境配置](https://github.com/buzzerbeat/subo-apps/wiki/Environment-config)
+* [创建子应用](https://github.com/buzzerbeat/subo-apps/wiki/Creating-new-application)
 
 
 ## 子项目  
@@ -14,8 +14,8 @@
 * [图片相关](https://github.com/buzzerbeat/subo-apps/wiki/Media-Module)
 * [脚本](https://github.com/buzzerbeat/subo-apps/wiki/Console-Module)
 * 后台管理
-* [壁纸API](https://github.com/buzzerbeat/subo-apps/wiki/Wallpaper-app)
-* [小视频API](https://github.com/buzzerbeat/subo-apps/wiki/Micro-video-app)
+* [壁纸](https://github.com/buzzerbeat/subo-apps/wiki/Wallpaper-app)
+* [小视频](https://github.com/buzzerbeat/subo-apps/wiki/Micro-video-app)
 * [用户](https://github.com/buzzerbeat/subo-apps/wiki/User-Module)
 * 轻松一刻
 
