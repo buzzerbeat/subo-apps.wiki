@@ -1,6 +1,9 @@
 ## API
 
 
+type=1[设备类型]的用户是没有查看个人信息，评论以及其他权限的。越权均返回401
+
+
 ### 用户信息\[GET\]\[Auth\]
 
        /user/info  
@@ -56,6 +59,15 @@
 - message : 消息
 - user\* : 成功时返回userInfo，参考/user/info
 
+
+### 设备注册\[POST\]
+
+       /user/device-register
+参数
+- device_uuid : 设备的uuid
+- client : client id
+- client_secret : client secret
+
 ### 第三方注册\[POST\]
 
        /user/third-register   
@@ -89,6 +101,14 @@
 - message : 消息
 - user\* : 成功时返回userInfo，参考/user/info
 
+
+### 设备登录\[POST\]
+
+       /user/device-login   
+参数
+- device_uuid : 设备的uuid
+- client : client id
+- client_secret : client secret
 
 ### 第三方登录\[POST\]
 
