@@ -23,3 +23,19 @@
 
 ## 开发说明
 
+子模块一共有4个
+
+根项目：https://github.com/buzzerbeat/subo-apps
+管理模块：https://github.com/buzzerbeat/backend
+壁纸应用：https://github.com/buzzerbeat/wallpaper
+小视频应用：https://github.com/buzzerbeat/microvideo
+
+代码ci到对应模块
+
+上线步骤：
+1. 子模块pull最新更新
+2. 子模块ci代码，push
+3. 根项目pull最新更新
+4. 根项目add子模块更新，push
+5. 线上机根项目下pull
+
