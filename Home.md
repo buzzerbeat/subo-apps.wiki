@@ -14,8 +14,8 @@
 * [图片相关](https://github.com/buzzerbeat/subo-apps/wiki/Media-Module)
 * [脚本](https://github.com/buzzerbeat/subo-apps/wiki/Console-Module)
 * 后台管理
-* [壁纸API](https://github.com/buzzerbeat/subo-apps/wiki/壁纸API)
-* [小视频API](https://github.com/buzzerbeat/subo-apps/wiki/小视频API)
+* [壁纸API](https://github.com/buzzerbeat/subo-apps/wiki/Wallpaper-app)
+* [小视频API](https://github.com/buzzerbeat/subo-apps/wiki/Micro-video-app)
 * [用户](https://github.com/buzzerbeat/subo-apps/wiki/User-Module)
 * 轻松一刻
 
