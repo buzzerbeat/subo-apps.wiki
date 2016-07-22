@@ -141,7 +141,7 @@ type=1[设备类型]的用户是没有查看个人信息，评论以及其他权
 
 ### 修改资料：密码，昵称，性别，头像\[POST\]\[Auth\]
 
-       /v2/user/edit
+       /user/edit
 参数
 - username\* : 昵称，中英文数字下划线，长度2-12，不允许重复，3个月只能改一次
 - sex\* : 性别
@@ -158,9 +158,9 @@ type=1[设备类型]的用户是没有查看个人信息，评论以及其他权
     
 ### 昵称验证\[POST\]
 
-       /v2/user/name-valid
+       /user/name-valid
 参数
-- nickname : 昵称
+- username : 昵称
 
 返回
 - status : 0成功1失败
