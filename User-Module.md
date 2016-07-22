@@ -102,14 +102,6 @@ type=1[设备类型]的用户是没有查看个人信息，评论以及其他权
 - user\* : 成功时返回userInfo，参考/user/info
 
 
-### 设备登录\[POST\]
-
-       /user/device-login   
-参数
-- device_uuid : 设备的uuid
-- client : client id
-- client_secret : client secret
-
 ### 第三方登录\[POST\]
 
        /user/third-login   
@@ -244,3 +236,17 @@ type=1[设备类型]的用户是没有查看个人信息，评论以及其他权
 返回
 - status : 0成功,未过期1失败，已过期
 - message : 消息
+
+
+### 评论\[POST\]\[Auth\]
+
+       /comment/send
+
+参数
+- content : 评论内容
+- sid : 资源sid
+- \*reply : 回复评论sid
+返回
+- status : 0成功,未过期1失败，已过期
+- message : 消息
+- data : 评论实体
