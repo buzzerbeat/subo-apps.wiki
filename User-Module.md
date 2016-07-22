@@ -161,6 +161,8 @@ type=1[设备类型]的用户是没有查看个人信息，评论以及其他权
        /user/name-valid
 参数
 - username : 昵称
+- client : client id
+- client_secret : client secret
 
 返回
 - status : 0成功1失败
@@ -171,6 +173,8 @@ type=1[设备类型]的用户是没有查看个人信息，评论以及其他权
        /user/mobile-valid
 参数
 - mobile : 手机号
+- client : client id
+- client_secret : client secret
 
 返回
 - status : 0成功1失败
@@ -193,6 +197,8 @@ type=1[设备类型]的用户是没有查看个人信息，评论以及其他权
 参数
 - oid : 第三方oid
 - from : 值为qq，weixin，weibo
+- client : client id
+- client_secret : client secret
 
 返回
 - status : 0成功1失败
@@ -211,19 +217,6 @@ type=1[设备类型]的用户是没有查看个人信息，评论以及其他权
 - status : 0成功1失败
 - message : 消息
 - user\* : 成功时返回userInfo，参考/user/info
-
-### 发评论\[POST\]\[Auth\]
-
-       /post/send
-参数
-- content : 评论内容
-- sid : 资源sid
-- reply\* : 回复评论的sid
-
-返回
-- status : 0成功1失败
-- message : 消息
-- data : 成功的话，返回评论实体
 
 
 ### Token检查\[GET\]
