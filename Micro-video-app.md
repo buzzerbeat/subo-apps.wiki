@@ -110,3 +110,23 @@ API
 ### 分类列表\[GET\]\[REST\]
        
        /categories
+
+### 我收藏的视频\[POST\]\[Auth\]
+
+       /video/fav-list
+
+
+
+### 收藏视频\[POST\]\[Auth\]
+
+       /video/fav
+
+参数
+- sid : 资源sid
+
+### 赞视频\[POST\]\[Auth\]
+
+       /video/like
+
+参数
+- sid : 资源sid
