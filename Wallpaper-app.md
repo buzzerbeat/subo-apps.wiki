@@ -51,14 +51,11 @@ API
 
        /album/fav-list
 
-参数
-- sid : 资源sid
+
 
 
 ### 我收藏的图片\[POST\]\[Auth\]
 
        /image/fav-list
 
-参数
-- sid : 资源sid
 
