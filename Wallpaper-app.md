@@ -16,3 +16,49 @@ API
 ### 分类列表\[GET\]\[REST\]
        
        /albums
+
+### 收藏图片\[POST\]\[Auth\]
+
+       /image/fav
+
+参数
+- sid : 资源sid
+
+
+### 收藏图集\[POST\]\[Auth\]
+
+       /album/fav
+
+参数
+- sid : 资源sid
+
+
+### 赞资源\[POST\]\[Auth\]
+
+       /image/like
+
+参数
+- sid : 资源sid
+
+### 收藏图集\[POST\]\[Auth\]
+
+       /album/fav
+
+参数
+- sid : 资源sid
+
+### 我收藏的图集\[POST\]\[Auth\]
+
+       /album/fav-list
+
+参数
+- sid : 资源sid
+
+
+### 我收藏的图片\[POST\]\[Auth\]
+
+       /image/fav-list
+
+参数
+- sid : 资源sid
+
