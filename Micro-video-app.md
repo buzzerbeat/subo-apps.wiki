@@ -107,6 +107,13 @@ API
 参数：
        cat=[id]
 
+### 视频详情\[GET\]\[REST\]
+       
+       /videos/{$sid}
+
+参数：
+       expand=relationVideos
+
 ### 分类列表\[GET\]\[REST\]
        
        /categories
