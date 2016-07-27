@@ -118,12 +118,6 @@ API
        
        /categories
 
-### 我收藏的视频\[POST\]\[Auth\]
-
-       /video/fav-list
-
-
-
 ### 收藏视频\[POST\]\[Auth\]
 
        /video/fav
@@ -137,3 +131,11 @@ API
 
 参数
 - sid : 资源sid
+
+### 我收藏的视频\[GET\]\[Auth\]
+
+       /video/fav-list
+
+### 我喜欢的视频\[GET\]\[Auth\]
+
+       /video/like-list
