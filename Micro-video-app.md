@@ -1,3 +1,54 @@
+API
+===
+
+注：
+
+**\[REST\]**表示接口为RESTful风格接口
+
+**\[Auth\]**表示Header需要传Authorization参数
+
+\*表示参数可选
+
+### 视频列表\[GET\]\[REST\]
+       
+       /videos
+
+参数：
+       cat=[id]
+
+### 视频详情\[GET\]\[REST\]
+       
+       /videos/{$sid}
+
+参数：
+       expand=relationVideos
+
+### 分类列表\[GET\]\[REST\]
+       
+       /categories
+
+### 收藏视频\[POST\]\[Auth\]
+
+       /video/fav
+
+参数
+- sid : 资源sid
+
+### 赞视频\[POST\]\[Auth\]
+
+       /video/like
+
+参数
+- sid : 资源sid
+
+### 我收藏的视频\[GET\]\[Auth\]
+
+       /video/fav-list
+
+### 我喜欢的视频\[GET\]\[Auth\]
+
+       /video/like-list
+
 视频类型
 ===
 
@@ -87,55 +138,3 @@
 参数：POST参数 `code` 
 
 返回：HTML输出即为实际的视频url
-
-
-API
-===
-
-注：
-
-**\[REST\]**表示接口为RESTful风格接口
-
-**\[Auth\]**表示Header需要传Authorization参数
-
-\*表示参数可选
-
-### 视频列表\[GET\]\[REST\]
-       
-       /videos
-
-参数：
-       cat=[id]
-
-### 视频详情\[GET\]\[REST\]
-       
-       /videos/{$sid}
-
-参数：
-       expand=relationVideos
-
-### 分类列表\[GET\]\[REST\]
-       
-       /categories
-
-### 收藏视频\[POST\]\[Auth\]
-
-       /video/fav
-
-参数
-- sid : 资源sid
-
-### 赞视频\[POST\]\[Auth\]
-
-       /video/like
-
-参数
-- sid : 资源sid
-
-### 我收藏的视频\[GET\]\[Auth\]
-
-       /video/fav-list
-
-### 我喜欢的视频\[GET\]\[Auth\]
-
-       /video/like-list
