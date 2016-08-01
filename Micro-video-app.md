@@ -90,22 +90,22 @@ API
      },
 
 
-* site_url：原网页的url
+* site_url：原网页的url，用于来源展示
 * url：视频url，一般为mp4地址
 * m3u8_url：视频m3u8的url，也可能无
 * regexSetting：正则、json匹配、特殊处理类型时，该字段不为null
      * site：处理的网站来源，处理流程稍后解释
      * type:0为url播放，1为正则，2为json，3为其他
-     * app_req_url：对于json和其他特殊处理的类型，app_req_url为app需要请求的url
+     * app_req_url：app需要请求的url
      * pattern：对于正则类型，该值为正则的pattern；对于json类型，该值为json匹配的规则pattern
-     * matches_index：对于正则类型，该值为正则的匹配的 index
+     * matches_index：对于正则类型，该值为正则的匹配的index
      * headers：访问site_url或app_req_url，要将headers参数代入
     
 视频解析流程
 ===
 1. app解析api数据，如果regexSetting为null，则直接播放url（m3u8如果可用，ios可以选择播放m3u8_url）
 2. regexSetting不为空，判断type类型
-    3. type=1，则请求site_url原网页，用pattern和matches_index的匹配结果作为url播放。
+    3. type=1，请求app_req_url原网页，用pattern和matches_index的匹配结果作为url播放。
     3. type=2，请求app_req_url地址，得到的json按照pattern 规则解析（客户端自己实现），得到的结果作为url播放。
     3. type=3，按照app对于每个源预定义的逻辑进行处理，播放。app中维护一个当前版本支持的site列表（例如：toutiao），如果当前的site不在列表中，则尝试直接播放url；如果失败，提示用户升级到最新版本。
 
